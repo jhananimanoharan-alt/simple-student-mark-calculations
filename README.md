@@ -1,2 +1,3 @@
-##continuous integration
-This project uses Github for continuous integrations Automation New version
+## version control practices
+
+This project uses Github for version control
